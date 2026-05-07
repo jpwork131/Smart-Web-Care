@@ -1,7 +1,5 @@
 import { LpNavbar1 } from "@/components/pro-blocks/landing-page/lp-navbars/lp-navbar-1";
 import { HeroSection2 } from "@/components/pro-blocks/landing-page/hero-sections/hero-section-2";
-
-import { FeatureSection9 } from "@/components/pro-blocks/landing-page/feature-sections/feature-section-9";
 import { StatsSection4 } from "@/components/pro-blocks/landing-page/stats-sections/stats-section-4";
 
 import { FaqSection2 } from "@/components/pro-blocks/landing-page/faq-sections/faq-section-2";
@@ -24,7 +22,6 @@ export default function Page() {
       <div id="features">
         <BenefitsSection1 />
         <TechStackSection />
-        <FeatureSection9 />
       </div>
       <div id="services">
         <ServicesSection1 />

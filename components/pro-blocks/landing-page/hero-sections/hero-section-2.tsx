@@ -61,7 +61,7 @@ export function HeroSection2() {
 
           {/* CTA Buttons */}
           <div className="flex flex-col gap-3 sm:flex-row">
-            <Button>Try for free</Button>
+            <Button>Get Started</Button>
             <Button variant="ghost">
               How it works
               <ArrowRight />
