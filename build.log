@@ -1,0 +1,30 @@
+
+> my-v0-project@0.1.0 build /vercel/share/v0-project
+> next build
+
+   ▲ Next.js 15.2.6
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully
+   Skipping validation of types
+   Linting ...
+   Collecting page data ...
+   Generating static pages (0/4) ...
+   Generating static pages (1/4) 
+   Generating static pages (2/4) 
+   Generating static pages (3/4) 
+ ✓ Generating static pages (4/4)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ○ /                                    38.4 kB         139 kB
+└ ○ /_not-found                            977 B         102 kB
++ First Load JS shared by all             101 kB
+  ├ chunks/389-cb8ae4a3dd4812e2.js       45.7 kB
+  ├ chunks/f32ea847-9cbdfbcf6efcd440.js  53.3 kB
+  └ other shared chunks (total)          1.92 kB
+
+
+○  (Static)  prerendered as static content
+
