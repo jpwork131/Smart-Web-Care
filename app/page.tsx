@@ -21,17 +21,27 @@ export default function Page() {
     <main>
       <LpNavbar1 />
       <HeroSection2 />
-      <BenefitsSection1 />
-      <TechStackSection />
-      <FeatureSection9 />
-      <ServicesSection1 />
-      <ServicesSection2 />
-      <AboutSection1 />
-      <FounderSection />
-      <StatsSection4 />
+      <div id="features">
+        <BenefitsSection1 />
+        <TechStackSection />
+        <FeatureSection9 />
+      </div>
+      <div id="services">
+        <ServicesSection1 />
+        <ServicesSection2 />
+      </div>
+      <div id="about">
+        <AboutSection1 />
+        <FounderSection />
+        <StatsSection4 />
+      </div>
       <ConsultationCtaSection />
-      <ContactCtaSection />
-      <FaqSection2 />
+      <div id="contact">
+        <ContactCtaSection />
+      </div>
+      <div id="faq">
+        <FaqSection2 />
+      </div>
       <Footer2 />
     </main>
   );

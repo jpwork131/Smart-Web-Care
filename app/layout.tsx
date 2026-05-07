@@ -12,7 +12,6 @@ export const metadata: Metadata = {
   title: "Smart Web Care - Professional IT Solutions & Web Services",
   description:
     "Transform your digital presence with Smart Web Care. Expert web development, IT consulting, and comprehensive web solutions for growing businesses.",
-    generator: 'v0.app'
 };
 
 export default function RootLayout({
@@ -23,7 +22,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="bg-background" suppressHydrationWarning>
       <head />
-      <body className={`${onest.variable} relative antialiased`}>
+      <body className={`${onest.variable} relative antialiased`} suppressHydrationWarning>
           {children}
         </body>
     </html>

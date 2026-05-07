@@ -8,10 +8,10 @@ import Link from "next/link";
 
 const MENU_ITEMS = [
   { label: "Features", href: "#features" },
-  { label: "How it works", href: "#how-it-works" },
-  { label: "Docs", href: "https://www.shadcndesign.com/pro-blocks" },
-  { label: "Pricing", href: "#pricing" },
+  { label: "Services", href: "#services" },
+  { label: "About", href: "#about" },
   { label: "FAQ", href: "#faq" },
+  { label: "Contact", href: "#contact" },
 ] as const;
 
 interface NavMenuItemsProps {
